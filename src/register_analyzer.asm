@@ -38,7 +38,8 @@ section .bss ;uninitialized stuff
 
 section .text ;code goes here
 global main ;linker entry point
-main: ;start of main
+main:
+    mov rbp, rsp; for correct debugging ;start of main
     push rbp ; save old rbp
     mov rbp, rsp ;for correct debuging
     push rbx ; callee-saved, gotta restore it later
