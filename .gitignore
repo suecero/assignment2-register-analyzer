@@ -1,0 +1,10 @@
+*.o
+*.obj
+*.exe
+*.out
+*.lst
+*.map
+STUDY_NOTES.md
+.DS_Store
+Thumbs.db
+.vscode/
